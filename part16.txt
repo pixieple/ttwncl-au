@@ -91,7 +91,7 @@ f: Cepetann
 A: SABAR
 A: [sent a picture: pict/50.jpg] lunas yh
 A: dh sana buruna pulanggg nnti kemaleman sampe rumahnyaaa
-f: [replied to D's chat: pict/50.jpg lunas yh] Cantiknya pacarku
+f: [replied to D's chat: lunas yh] Cantiknya pacarku
 f: Oh my, aku otw sekaranf
 f: Ke rumah kamu
 A: LOH HE
