@@ -13,13 +13,6 @@ W: [call: suara tak terjawab]
 [twitter]
 tweet by w: Kenapa tiba-tiba susah dihubungin?
 [wa] Alysa Angel🤍 | pict/a_wa.jpg |
-W: Pagi sayang
-W: Nanti mau cari sarapan dimanaa?
-W: Mandala?
-W: Pasar ngasem?
-W: Kotagede?
-W: Syaa
-W: Belum bangun?
 W: [call: suara tak terjawab]
 W: [call: suara tak terjawab]
 W: Siap ga siap aku jemput kamu jam 8 ya Sya
@@ -30,6 +23,7 @@ tweet by w: Oh
 tweet by w: Jadi semalem dia nginep di rumah Kirana
 w: Padahal bilangnya gajadi
 tweet by w: Berani juga ya kamu
+w: Let's see what can i do
 [narasi]
 Alysa terbangun mendengar alarm ponsel Kirana di sampingnya. Ia mengucek-ngucek matanya sambil merogoh samping bantalnya mencari ponsel Kirana untuk mematikan alarmnya. Sambil masih setengah sadar, ia melihat jam di layar ponsel Kirana menunjukkan pukul 08.15 wib.
 "Hah!" Alysa terperanjat, ia sepenuhnya terbangun saat itu juga.
@@ -90,6 +84,71 @@ f: Wkwkwkwk
 f: Udah, goodnight ya sayang ❤️
 A: gunitee nuuu ❤️❤️❤️
 --- 🍀🍀🍀 ---
+--- POV: Chandra’s Phone | C  ---
+[wallpaper] pict/c_rc.jpg
+[wa] alysaa | pict/a_wa.jpg |
+C: sa, hari ini lo free nggak?
+C: boleh titip pudding ga
+C: ini pada mau ke solo jenguk sodara ada yang opname, ganang lagi di salatiga soalnya
+[twitter]
+tweet by c: tumben banget chatnya centang 1
+c: tapi udah beberapa hari ga nongol juga di grup
+[wa] rumpi no secret muach🤫💅🏻 | pict/rumpi.jpg | alysaa, ganang, kiki, You
+k: Pak heru kucingnya udah ketemu belom jadinya? 😔
+g: alysa tau kali kan sebelah rumahnya
+g: p info @alysaa
+k: Kasihan gue kemaren liat istrinya nyariin keliling komplek matanya sembab banget
+C: kok gue chat alysa centang 1 ya
+g: tumben
+k: Gue barusan chat juga ceklis chan 
+k: Lagi off kali 🤔🤔
+g: lah tapi di grup ini ceklisnya 2 coy
+g: cek tuh di info chat terkirim ke alysa kok chatnya
+k: Lah iya 😐😐😐😐
+C: di block?
+k: [sent a sticker: pict/1.jpg]
+k: Saatnya gue keluarin stickernya alysa
+k: KENAPA DI BLOCK DAH
+C: ada yang abis main sama dia ga?
+k: Kemaren2 dia nginep rumah gue chan
+k: Oiya abis dia balik dia gaada ngehubungi gue lagi
+k: Oh... Keknya gue tau...
+g: apa
+A: apa
+k: [replied to D's chat: apa] Pc aja
+g: [replied to k's chat: Pc aja] pc gue juga dong
+k: Gabisa ini urusan orang dewasa
+g: monyet
+[wa] kiki| pict/k_wa.jpg |
+k: CHAN GUE BARU INGET 😐
+C: apa
+k: Jadi kemaren gue sempet minta dia nginep buat nemenin gue
+k: Long story short dia jadi nginep tapi minta gue buat ga update maupun ga ngomong siapa2 kalo dia nginep
+k: Keknya dia ga dibolehin sama cowoknya deh, tapi dia nekat 😭
+C: kenapa ga dibolehin
+k: Gatau, lupa gue
+k: Intinya gitu. Terus besoknya dia ada janji sama cowoknya pagi kan, dia bangun kesiangan. Keknya ketahuan gara2 itu 🤔
+C: terus dia jadi block kita?
+k: Dipikir2 juga ga nyambung si 😅😅😅
+C: kenapa dia block kita tapi masih ada di grup?
+k: Gaboleh suudzon
+k: Kepencet kali? 😅😅
+C: gue tadi chat dia mau nitip pudding, dia pasti seneng kan kalo gue titipin pudding
+C: tapi chat gue centang satu doang
+C: terus gue inget-inget dia juga ga nongol di grup
+k: Ntar deh gue samper kerumahnya 😤😤
+k: Kenapa pudding di titipin?
+C: ini sepupu gue yang di solo ada yang opname, jadi mau jenguk. kan gamungkin gue bawa pudding kesana
+k: Oh sama gue aja 🤩
+k: langsung drop rumah sini. Gue udah balik
+C: ok, bentar lagi otw
+[twitter]
+tweet by c: gue ada salah sama dia apa ya
+c: semoga gaada deh
+c [replied to c]: ga enak banget rasanya pas tau kalo dia block gue
+--- 🍀🍀🍀 ---
+--- POV: Alysa’s Phone | A  ---
+[wallpaper] pict/a_rc.jpg
 [twitter]
 tweet by a: hmmm
 a: kok ada yg aneh ya... 
@@ -102,7 +161,7 @@ a: GRUP RUMPI KEMANE JIR
 A: HAH
 A: [sent a sticker: pict/14.jpg]
 A: 999+ CHAT INI APA YA
-G: telat lo telat
+G: baru aja mau gue dm di twt lo sa
 K: Artisnya baru muncul nih 😐
 A: GRUPNYA KE ARSIP WOE MAAP
 A: [sent a sticker: pict/6.jpg]
@@ -130,6 +189,7 @@ A: pas gue nginep di kirana itu bangun2 hp gue udh mati sebenernya
 A: apa pas itu ya kepencet2 terus mati sendiri?
 C: iya kali
 A: hadeh hp jgn rusak dong gue bokek
+A: [sent a sticker: pict/6.jpg]
 A: pantesan gue ngerasa aneh, kok seminggu ini tenang bgt hp gue
 G: [replied to D's chat: pantesan gue ngerasa aneh, kok seminggu ini tenang bgt hp gue] oh jadi kita ganggu buat lo ya sa?
 A: APASIH GAN DARITADI SENSI AMAT LO
@@ -138,7 +198,7 @@ A: NGEJOKS KAYA SERIUS GITU
 A: HAMPIR AJA GUE IKUTAN NGAMUK LO FITNAH MULU
 G: 🤪🤪🫵🏻
 A: chan titip tendangin ganang dong @Chandra 911
-G: sialan gue ditendang beneran anjing
+G: EH SIALAN GUE DITENDANG BENERAN ANJING
 C: [replied to D's chat: chan titip tendangin ganang dong @Chandra 911] done
 A: trims so much
 [twitter]
@@ -154,6 +214,8 @@ A: lebay
 K: jablay
 s: Wkwkwkwk
 --- 🍀🍀🍀 ---
+--- POV: Chandra’s Phone | C  ---
+[wallpaper] pict/c_rc.jpg
 [wa] Internal Seventh Corps. | | bang jehian sc, katarina sc, onu sc, pak josh sc, rose sc, You
 r: selamat pagi rekan-rekan, saya Rosesiana dari divisi IT izin mengirimkan undangan pernikahan kami. saya harap para rekan berkenan untuk hadir di hari istimewa kami.
 www.undangan.com/Rose-&-Jimmy-Wedding-Invitation/
@@ -209,32 +271,97 @@ e: buruan sini lu ada yg mau kita bahas
 C: [replied to e's chat: bener wkwk orang dia lagi cekikikan sama gue daritadi] anjirr
 C: gue udah deg-degan takut bakalan kena sp
 C: [replied to e's chat: buruan sini lu ada yg mau kita bahas] ya sabar ini nunggu lift
+[narasi]
 Chandra memasuki ruangan Joshua dan sudah ada Jehian yang lebih dulu tiba karna ruangan mereka saling bersebelahan.
 “Ada apa, bang?”
 “Si Jehian kepo tuh, sama Onu dan pacarnya. Gimana mereka?” ucap Joshua
 “Bang, sumpah ya—“ ucapan Chandra terputus dengan reaksi Jehian yang tiba-tiba, “Tuh kan bener, gua bilang juga apa bang.” Jehian sedikit bersemangat mendengar respon Chandra sambil menunjuk ke arah Joshua.
-“Kenape, bang?” tanya Chandra
+“Kenapa?” tanya Chandra
 “Hahaha, gapapa. Lu lanjut dulu deh gua mau denger”
-Chandra pun menceritakan semua kejadian yang ia tahu tentang Alysa dan Onu, seperti saat mereka menjemput Kirana, dan kejadian batal menginap kemarin. Jehian hanya tersenyum saat mendengarnya, sedangkan Joshua menampakkan ekspresi tidak percaya dengan apa yang tengah ia dengar.
-“Yaampun, aku beneran nggak nyangka kalo sebegitunya.” 
+Chandra pun menceritakan semua kejadian yang ia tahu tentang Alysa dan Onu, seperti saat mereka menjemput Kirana, kejadian batal menginap yang sudah terjadi sebanyak dua kali, dan kecurigaannya pada kejadian nomornya yang di blokir kemarin. Jehian hanya tersenyum saat mendengarnya, sedangkan Joshua menampakkan ekspresi tidak percaya dengan apa yang tengah ia dengar.
+“Yaampun, aku beneran nggak nyangka kalo sebegitunya.”
 “Terus, lo tadi ngomong gitu kenapa bang?” tanya Chandra pada Jehian
-“Gua dulu pernah bilang kan sama lu, kalo ada sesuatu tentang Onu?” Jehian menatap Chandra dan Joshua secara bergantian sebelum melanjutkan kalimatnya, “Gua curiga tentang sesuatu dari Onu”
+“Gua dulu pernah bilang kan sama lu, kalo ada sesuatu tentang Onu?” Jehian menatap Chandra dan Joshua secara bergantian sebelum melanjutkan kalimatnya, “Gua sebenernya curiga sama dia,”
 Chandra menyadari dirinya masih berdiri di dekat pintu, akhirnya ia menghampiri sofa di sebelah Jehian dan duduk sambil menunggu cerita dari Jehian.
-
-“Awalnya, dulu gua sempet ga sengaja ketemu Onu sama cewek. Udah agak lama sih, sekitar 2 tahun lalu. Kebetulan mereka lagi ribut, si ceweknya ampe mohon-mohon gitu tapi Onu nya sampe narik tu cewek kek agak maksa gitu buat masuk mobil, karna beneran kelihatan sekasar itu nariknya. Abis itu besoknya gua ga nanya apa-apa ke Onu, gamau ikut campur dan gue anggep orang pacaran lagi berantem biasa. tapi dua bulan setelah itu, istri gua cerita dia ngeliat cowok mirip onu di tempat kerja dia. kalian tau kan istri gua kerja dimana?”
-
+“Awalnya, dulu gua sempet ga sengaja ketemu Onu sama cewek. Udah agak lama sih, sekitar 2 tahun lalu. Gua ga liat cewenya siapa. Kebetulan mereka lagi ribut, si ceweknya ampe mohon-mohon gitu tapi Onu nya sampe narik tu cewek kek agak maksa gitu buat masuk mobil, karna beneran kelihatan sekasar itu nariknya. Abis itu besoknya gua ga nanya apa-apa ke Onu, gamau ikut campur dan gue anggep orang pacaran lagi berantem biasa. tapi dua bulan setelah itu, istri gua cerita dia ngeliat cowok mirip onu di tempat kerja dia. kalian tau kan istri gua kerja dimana?”
 Chandra melirik ke arah Jehian, “Di rumah sakit.. jiwa?”
-
-“Ya lu simpulin aja lah ya sendiri. Di sana istri gua ngeliat orang yg mirip onu ini nyamperin salah satu pasien, tapi pasiennya nolak gamau ketemu dia. Dan ternyata pasiennya cewek.”
-
+Jehian tersenyum, “Nah. Di sana istri gua ngeliat orang yg mirip onu ini nyamperin salah satu pasien, tapi pasiennya nolak gamau ketemu dia. Dan ternyata pasiennya cewek.”
 “Jehian, kamu aman cerita kaya gini?” tanya Joshua
-
-“Makanya gua suruh kalian nyimpulin sendiri, cerita dari istri gua juga berhenti sampe situ doang.” balas Jehian.
-
-Joshua mengernyitkan dahinya, “Emangnya perempuan yang kamu lihat dengan perempuan yang ada di rs adalah orang yang sama?”
-
+“Makanya kalian simpulin sendiri aja dah, cerita dari istri gua juga berhenti sampe situ doang.” balas Jehian.
+Joshua mengernyitkan dahinya, “Emang perempuan yang kamu lihat dengan perempuan yang ada di rs itu orang yang sama?”
 “Kaga tau. Tapi begitu denger cerita dari Chandra, entah kenapa gua jadi yakin kalo dua cewek tadi adalah orang yang sama. Liat tuh kelakuannya macem orang ga beres. Lu sebagai cowok yang pernah punya pasangan, apa menurut lo wajar kaya gitu?” Jehian melontarkan pertanyaannya pada Joshua, ia merenung sejenak sebelum menjawab, “Em.. Iya sih, aku lebih bertanya-tanya ‘kenapa’ caranya seperti itu”
-
 “Gua beneran sus banget sama Onu. Bikin gua mikir berbagai macam kemungkinan yang terjadi. Tapi itu kan cuma spekulasi gua, bisa aja gua salah.”
-
 Semakin Chandra mendengar cerita dari Jehian, semakin ia membeku di posisinya. Kepalanya seperti dihantam benda keras tiba-tiba, kerongkongannya kering hingga ia tidak bisa merespon dengan satu patah kata pun. Yang ia pikirkan saat ini adalah Alysa. Pikirannya mulai penuh dengan skenario-skenario buruk yang akan menimpa Alysa di kemudian hari.
+[twitter]
+tweet by c: sa yaampun gue jadi khawatir sama lo
+tweet by c: sa lo bahagia beneran kan sama dia?
+c: ya tuhan tolong jagain alysa please
+tweet by c: semoga lo gapapa ya sa
+[wa] kiki| pict/k_wa.jpg |
+C: nanti kerumah
+C: gue mau ngomong sesuatu
+k: 👌🏻🆗
+k: Kenapa ga ngabarin di grup? 🤔🤔
+C: gue cuma ngajak lo
+k: Alysa?
+C: gak gue ajak
+C: mau ngomongin sesuatu tentang dia
+k: Kenapa ga chat aja brok
+C: sekalian sama ganang
+C: biar gue ga bolak-balik ngomong
+k: 🆗👌🏻👍🏻🫡
+[twitter]
+tweet by K: COY SEREM BANGET
+tweet by g: horor jir merinding gue
+[wa] rumpi no secret muach🤫💅🏻 | pict/rumpi.jpg | alysaa, ganang, kiki, You
+A: kalian lagi pada nobar?
+k: Hah? Kaga
+A: kok twit lo sama ganang mirip
+A: kalian nobar horor?
+g: kagak sa
+g: gue aja baru sampe rumah
+k: Gue emang kebetulan lagi di rumah mereka sih sa 😅😅 
+A: ih kok ga ajak2 :((
+A: [sent a sticker: pict/6.jpg]
+k: Gue kira lu ngedate 😅😅
+k: Sini lah nyusul kalo mau
+A: tunggu yak
+--- POV: Alysa’s Phone | A  ---
+[wallpaper] pict/a_rc.jpg
+[wa] Nonuu💞 | pict/w_wa.jpg |
+A: sayangg aku mau ke rumah chandra bentar yaa
+f: Jam segini mau ngapain?
+A: kirana lagi disana jadi aku samper sekalian
+A: kebetulan ganang juga baru pulang jd mumpung lengkap anaknya hehe
+f: Pulang jam berapa?
+A: berangkat aja blom udh ditanyain kapan pulang 😭😭😭
+f: Biar ga ada alasan tiba-tiba nginep dan lain-lain
+f: Pulang jam berapa. Biar kalo kamu ketiduran aku bakal jemput kamu langsung
+A: iya2 😭😭😭
+A: jam 10 ya
+f: Jam 9
+A: LAH INI AJA JAM 8.20 LOH NUU 😭😭
+A: 10 pliss
+f: Jam 9 pulang ya sayang, ga pulang aku jemput
+f: Aku mau sleep call
+A: alamak,,, yasudah
+A: baik sayank
+A: ak otw yaah
+f: Hati-hati sayang
+f: Hp harus standby terus ya. Awas kalo tiba-tiba susah dihubungi
+A: amaan batre 100
+f: Good
+[wa] Kirana Ratu Emot | pict/k_wa.jpg |
+K: KOK LU UDAH BALIK 😐😐
+K: GUE TINGGAL BOKER DOANG JIR
+A: mau slipkol sama ayank
+A: [sent a sticker: pict/30.jpg]
+K: YEU KAMPRET 🖕🏻🖕🏻🖕🏻
+K: Apaan jam segini balik
+K: Masih sore
+K: Cupu lu 👎🏻👎🏻
+A: besok2 masih bisa main loh
+K: JANJI YE 🫵🏻
+A: hooh tenangg
+K: Awas lu kalo gue ajak main tapi malah ngedate 😤
+A: [sent a sticker: pict/15.jpg]
