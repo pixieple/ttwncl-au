@@ -200,6 +200,13 @@ nav .on i{filter:none}
 .b:has(>.ctc){position:relative;display:flow-root}
 .ctc~.tm{position:absolute;float:none;right:10px;bottom:50px;margin:0}
 .fwd{color:var(--mute);font-size:13px;font-style:italic;margin-bottom:3px}
+.vn{display:flex;align-items:center;gap:8px;width:262px;max-width:100%;padding:4px 0 2px}
+.vnp{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:none;color:var(--mute);font-size:22px;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center}
+.vnw{flex:1;min-width:0;display:flex;align-items:center;gap:2px;height:30px}
+.vnw i{display:block;flex:none;width:3px;border-radius:2px;background:var(--mute);opacity:.5}
+.vnw i.on{background:#00a884;opacity:1}
+.vnd{flex:none;align-self:flex-end;min-width:34px;font-size:12px;color:var(--mute);text-align:right}
+.vnt{margin-top:6px;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -281,6 +288,21 @@ const bubbles=(chat,CHAT,me,grp)=>{let last='',tm='';const rows=[];
       h.append(a,$('div','ctcn',nm));
       ['Pesan','Simpan kontak'].forEach(s=>bt.append($('span',null,s)));
       c.append(h,bt);b.append(c)}
+    else if((x=t.match(/^\[vn:\s*(.*?)\]\s*$/i))){
+      const f=x[1].split('|').map(s=>s.trim()),isA=s=>/\.(m4a|mp3|ogg|wav|aac)$/i.test(s||''),src=f.slice(1).find(isA)||'',txt=f.slice(1).find(s=>s&&!isA(s))||'',du=f[0]||'0:00';
+      if(!src){b.append(txt||('🎤 '+du))}
+      else{
+        const vn=$('div','vn'),pl=$('button','vnp','▶'),wv=$('div','vnw'),dr=$('div','vnd',du);
+        const hs=Array.from({length:34},(_,j)=>6+Math.round(Math.abs(Math.sin(j*2.3+du.length))*22));
+        const bars=hs.map(hh=>{const e=$('i');e.style.height=hh+'px';wv.append(e);return e});
+        const au=new Audio(src);
+        const paint=p=>bars.forEach((e,j)=>e.classList.toggle('on',j/bars.length<p));
+        au.ontimeupdate=()=>{if(au.duration)paint(au.currentTime/au.duration);dr.textContent=fmtT(au.duration-au.currentTime)};
+        au.onended=()=>{pl.textContent='▶';paint(0);dr.textContent=du};
+        pl.onclick=e=>{e.stopPropagation();if(au.paused){au.play();pl.textContent='❚❚'}else{au.pause();pl.textContent='▶'}};
+        vn.append(pl,wv,dr);b.append(vn);
+        if(txt)b.append($('div','vnt',txt));
+      }}
     else if((x=t.match(/^\[sent a (picture|video|sticker|stiker)(?::\s*([^\]]+))?\]\s*(.*)$/))){
   const f=x[2]&&x[2].trim(),sk=/^(sticker|stiker)$/.test(x[1]),lbl=sk?'stiker':x[1]==='video'?'video':'foto';
   if(f){
@@ -306,7 +328,7 @@ const tweetsOf=TWEETS=>{const T=[];
     if(m)c.r.push({k:m[1],to:m[2],t:m[3]});
   });
   return T};
-
+const fmtT=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const getTxt=f=>fetch(f).then(r=>r.ok?r.text():'').catch(()=>'');
 const okTxt=t=>t.trim()&&!/^\s*<!doctype html/i.test(t);
 const sv=(k,v)=>{try{localStorage.setItem('au:'+k,JSON.stringify(v))}catch(e){}};
@@ -343,7 +365,7 @@ const mkTw=c=>{
 const mkWa=b=>{
   const [n,img,mem]=b.a,p=$('div','pn wa'),h=$('div','wh2'),bd=$('div','bd2'),ar=$('i',null,'▾'),wab=$('div','wab');
   let lastTxt='',built=false;
-  b.lines.forEach(l=>{const m=l.match(/^([A-Za-z]): ?(.*)$/);if(m&&!/^\[delete/.test(m[2])){let t=m[2].replace(/^\[replied to .*?\]\s*/,'').replace(/^\[(?:forwarded|diteruskan)(?:\s+(?:many|banyak))?\]\s*/i,'');t=/^\[sent a/.test(t)?'📷 '+t.replace(/^\[sent a [^\]]*\]\s*/,''):t;lastTxt=(mem?(m[1]===b.me?'Kamu':pk(m[1]).n.split(' ')[0])+': ':'')+t}});
+  b.lines.forEach(l=>{const m=l.match(/^([A-Za-z]): ?(.*)$/);if(m&&!/^\[delete/.test(m[2])){let t=m[2].replace(/^\[replied to .*?\]\s*/,'').replace(/^\[(?:forwarded|diteruskan)(?:\s+(?:many|banyak))?\]\s*/i,'');t=/^\[(?:contact|kontak):/i.test(t)?'👤 Kontak':/^\[vn:/i.test(t)?'🎤 Pesan suara':/^\[sent a/.test(t)?'📷 '+t.replace(/^\[sent a [^\]]*\]\s*/,''):t;lastTxt=(mem?(m[1]===b.me?'Kamu':pk(m[1]).n.split(' ')[0])+': ':'')+t}});
   const a=$('div','av',(n||'?')[0].toUpperCase());a.style.background=col('W');pic(a,img);
   const pv=$('small',null,lastTxt);bd.append($('b',null,n),pv);h.append(a,bd,ar);wab.hidden=true;const wpl=$('div','wpl');if(b.wp)wpl.style.backgroundImage='url("'+b.wp.replace(/"/g,'%22')+'")';wab.append(wpl);
   h.onclick=()=>{const open=wab.hidden;wab.hidden=!open;pv.textContent=open?(mem||''):lastTxt;pv.hidden=open&&!mem;ar.textContent=open?'▴':'▾';if(open&&!built){built=true;bubbles(wab,b.lines.join('\n'),b.me,!!mem)}};
