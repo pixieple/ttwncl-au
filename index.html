@@ -321,13 +321,15 @@ const bubbles=(chat,CHAT,me,grp)=>{let last='',tm='';const rows=[];
 const tweetsOf=TWEETS=>{const T=[];
   TWEETS.split('\n').forEach(l=>{
     let m=l.match(/^tweet by ([A-Za-z]): ?(.*)$/);
-    if(m){T.push({k:m[1],t:m[2],r:[]});return}
+    if(m){T.push({k:m[1],t:m[2],r:[],open:true});return}
     const c=T[T.length-1];if(!c)return;
     m=l.match(/^(waktu|suka|repost|tayang|gambar|qrt): ?(.*)$/);
-    if(m){c[m[1]]=m[2].trim();return}
+    if(m){c[m[1]]=m[2].trim();c.open=false;return}
     m=l.match(/^([A-Za-z])(?: \[replied to ([A-Za-z])\])?: ?(.*)$/);
-    if(m)c.r.push({k:m[1],to:m[2],t:m[3]});
+    if(m){c.r.push({k:m[1],to:m[2],t:m[3]});c.open=false;return}
+    if(c.open)c.t+='\n'+l;
   });
+  T.forEach(c=>c.t=c.t.trim());
   return T};
 const fmtT=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const getTxt=f=>fetch(f).then(r=>r.ok?r.text():'').catch(()=>'');
