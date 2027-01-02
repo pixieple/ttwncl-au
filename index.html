@@ -207,6 +207,7 @@ nav .on i{filter:none}
 .vnw i.on{background:#00a884;opacity:1}
 .vnd{flex:none;align-self:flex-end;min-width:34px;font-size:12px;color:var(--mute);text-align:right}
 .vnt{margin-top:6px;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.rpc{font-size:14px;color:var(--tmute);margin-top:4px}
 </style>
 </head>
 <body>
@@ -353,7 +354,11 @@ const parsePart=txt=>{
 const body=(k,c,tmText,to)=>{const bd=$('div','bd');bd.append(nameLine(k,tmText));const lb=lab(k);if(lb)bd.append(lb);if(to)bd.append($('div','to','Membalas '+pk(to).u));bd.append($('p','xt',c.t));return bd};
 const buildDet=(det,c)=>{
   let prev=null;
-  c.r.forEach(q=>{const r=$('div','xr'),ac=$('div','ac');ac.append(av(q.k));if(q.to&&prev){prev.classList.add('nx');r.classList.add('th')}const bd=body(q.k,q,'',q.to);bd.append(acts(q));r.append(ac,bd);det.append(r);prev=r});
+c.r.forEach(q=>{const r=$('div','xr'),ac=$('div','ac');ac.append(av(q.k));if(q.to&&prev){prev.classList.add('nx');r.classList.add('th')}
+  const fm=q.t.match(/^(.*?)\s*\[foto:\s*([^\]|]+?)\s*(?:\|\s*([^\]]*?)\s*)?\]\s*$/i),
+        bd=body(q.k,fm?{...q,t:fm[1]}:q,'',q.to);
+  if(fm){bd.append(pimg(fm[2].trim()));if(fm[3])bd.append($('div','rpc',fm[3]))}
+  bd.append(acts(q));r.append(ac,bd);det.append(r);prev=r});
 };
   const qrtCard=s=>{const f=s.split('|').map(x=>x.trim()),k=f[0],d=$('div','qrt'),h=$('div','qh'),a=av(k);a.style.cssText='width:20px;height:20px;font-size:10px';h.append(a,hn(k),$('span','mt',' '+pk(k).u));d.append(h);if(f[1])d.append($('p','xt',f[1]));if(f[2])d.append(pimg(f[2]));return d};
 const mkTw=c=>{
